@@ -1,0 +1,225 @@
+/* Yanyalı Fehmi Lokantası - Premium Demo Style */
+:root {
+    --royal-blue: #1b3a5d;
+    --gold: #c5a059;
+    --dark-wood: #3e2723;
+    --cream: #f9f7f2;
+    --text-dark: #2d2d2d;
+    --transition: all 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    --shadow: 0 20px 40px rgba(0,0,0,0.08);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: var(--cream);
+    color: var(--text-dark);
+    line-height: 1.8;
+}
+
+h1, h2, h3, .serif {
+    font-family: 'Cinzel', serif; /* Historical look */
+    font-weight: 700;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+/* Header */
+header {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    padding: 2rem 0;
+    border-bottom: 1px solid rgba(197, 160, 89, 0.2);
+}
+
+header nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    text-align: center;
+}
+
+.logo h1 {
+    font-size: 1.5rem;
+    color: var(--gold);
+    letter-spacing: 3px;
+    margin: 0;
+}
+
+.logo p {
+    font-size: 0.7rem;
+    letter-spacing: 5px;
+    color: white;
+    text-transform: uppercase;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 3rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    transition: var(--transition);
+}
+
+.nav-links a:hover {
+    color: var(--gold);
+}
+
+/* Hero */
+.hero {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1544148103-0773bf10d330?q=80&w=2000&auto=format&fit=crop') no-repeat center center/cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 4rem;
+    margin-bottom: 1rem;
+    letter-spacing: 5px;
+}
+
+.hero .since {
+    font-size: 1.2rem;
+    color: var(--gold);
+    margin-bottom: 2rem;
+    display: block;
+    letter-spacing: 8px;
+}
+
+.hero .divider {
+    width: 100px;
+    height: 2px;
+    background: var(--gold);
+    margin-bottom: 2rem;
+}
+
+/* History Section */
+.history {
+    padding: 10rem 0;
+    text-align: center;
+}
+
+.history h2 {
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+    color: var(--dark-wood);
+}
+
+.history p {
+    font-size: 1.3rem;
+    max-width: 900px;
+    margin: 0 auto;
+    font-style: italic;
+    color: #555;
+}
+
+/* Signature Dishes */
+.signature {
+    background: white;
+    padding: 8rem 0;
+}
+
+.section-head {
+    text-align: center;
+    margin-bottom: 6rem;
+}
+
+.section-head h2 {
+    font-size: 2.5rem;
+    color: var(--royal-blue);
+}
+
+.dish-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+}
+
+.dish-image {
+    height: 500px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    box-shadow: 20px 20px 0px var(--gold);
+}
+
+.dish-content h3 {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    color: var(--dark-wood);
+}
+
+.dish-content p {
+    font-size: 1.1rem;
+    color: var(--text-dark);
+    margin-bottom: 2rem;
+}
+
+/* Animations */
+[data-reveal] {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 1.2s ease-out;
+}
+
+[data-reveal].active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Footer */
+footer {
+    background: var(--dark-wood);
+    color: var(--gold);
+    padding: 8rem 0 4rem;
+    text-align: center;
+}
+
+footer .logo h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+footer .contact-info {
+    margin-top: 3rem;
+    display: flex;
+    justify-content: center;
+    gap: 4rem;
+    font-size: 0.9rem;
+    color: white;
+    opacity: 0.7;
+}
+
+.copyright {
+    margin-top: 5rem;
+    font-size: 0.8rem;
+    color: rgba(255,255,255,0.3);
+}
